@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" width="400" height="260">
+  <defs>
+    <linearGradient id="wall" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#d4c5a9"/>
+      <stop offset="100%" style="stop-color:#c4b090"/>
+    </linearGradient>
+    <linearGradient id="floor" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#8B6914"/>
+      <stop offset="100%" style="stop-color:#6B4F10"/>
+    </linearGradient>
+    <linearGradient id="bed" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#f5f0e8"/>
+      <stop offset="100%" style="stop-color:#e8e0d0"/>
+    </linearGradient>
+    <linearGradient id="sky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#87CEEB"/>
+      <stop offset="100%" style="stop-color:#B0E0FF"/>
+    </linearGradient>
+    <linearGradient id="badge" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a1a2e"/>
+      <stop offset="100%" style="stop-color:#16213e"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Room background wall -->
+  <rect width="400" height="260" fill="url(#wall)"/>
+
+  <!-- Floor -->
+  <rect y="190" width="400" height="70" fill="url(#floor)"/>
+  <!-- Floor planks -->
+  <line x1="0" y1="205" x2="400" y2="205" stroke="#5a3f0a" stroke-width="0.8" opacity="0.5"/>
+  <line x1="0" y1="220" x2="400" y2="220" stroke="#5a3f0a" stroke-width="0.8" opacity="0.5"/>
+  <line x1="0" y1="235" x2="400" y2="235" stroke="#5a3f0a" stroke-width="0.8" opacity="0.5"/>
+  <line x1="100" y1="190" x2="100" y2="260" stroke="#5a3f0a" stroke-width="0.5" opacity="0.4"/>
+  <line x1="200" y1="190" x2="200" y2="260" stroke="#5a3f0a" stroke-width="0.5" opacity="0.4"/>
+  <line x1="300" y1="190" x2="300" y2="260" stroke="#5a3f0a" stroke-width="0.5" opacity="0.4"/>
+
+  <!-- Window -->
+  <rect x="280" y="30" width="90" height="110" rx="4" fill="#8FAACC" opacity="0.3"/>
+  <rect x="280" y="30" width="90" height="110" rx="4" fill="url(#sky)" opacity="0.7"/>
+  <rect x="280" y="30" width="90" height="110" rx="4" fill="none" stroke="#8B7355" stroke-width="4"/>
+  <line x1="325" y1="30" x2="325" y2="140" stroke="#8B7355" stroke-width="3"/>
+  <line x1="280" y1="85" x2="370" y2="85" stroke="#8B7355" stroke-width="3"/>
+  <!-- Window curtains -->
+  <path d="M278 28 Q268 75 275 140" fill="#c9a87c" opacity="0.8"/>
+  <path d="M372 28 Q382 75 375 140" fill="#c9a87c" opacity="0.8"/>
+
+  <!-- Headboard -->
+  <rect x="40" y="95" width="220" height="70" rx="8" fill="#5C3D1E"/>
+  <rect x="48" y="102" width="204" height="56" rx="6" fill="#7A5230"/>
+  <!-- Headboard detail lines -->
+  <line x1="100" y1="108" x2="100" y2="152" stroke="#5C3D1E" stroke-width="1.5" opacity="0.5"/>
+  <line x1="150" y1="108" x2="150" y2="152" stroke="#5C3D1E" stroke-width="1.5" opacity="0.5"/>
+  <line x1="200" y1="108" x2="200" y2="152" stroke="#5C3D1E" stroke-width="1.5" opacity="0.5"/>
+
+  <!-- Bed base -->
+  <rect x="30" y="155" width="240" height="40" rx="4" fill="#4A2E0F"/>
+
+  <!-- Mattress -->
+  <rect x="35" y="148" width="230" height="48" rx="6" fill="url(#bed)"/>
+
+  <!-- Pillows -->
+  <rect x="45" y="152" width="85" height="32" rx="8" fill="white" opacity="0.95"/>
+  <rect x="48" y="155" width="79" height="26" rx="7" fill="white"/>
+  <rect x="165" y="152" width="85" height="32" rx="8" fill="white" opacity="0.95"/>
+  <rect x="168" y="155" width="79" height="26" rx="7" fill="white"/>
+
+  <!-- Blanket -->
+  <rect x="35" y="172" width="230" height="24" rx="4" fill="#4A7FA5" opacity="0.9"/>
+  <line x1="35" y1="178" x2="265" y2="178" stroke="white" stroke-width="1" opacity="0.4"/>
+  <!-- Blanket fold -->
+  <path d="M35 172 Q150 168 265 172" fill="#5A90B5" opacity="0.6"/>
+
+  <!-- Bedside table left -->
+  <rect x="5" y="158" width="28" height="36" rx="3" fill="#5C3D1E"/>
+  <rect x="7" y="160" width="24" height="15" rx="2" fill="#7A5230"/>
+  <rect x="7" y="177" width="24" height="15" rx="2" fill="#7A5230"/>
+  <!-- Lamp -->
+  <rect x="13" y="140" width="12" height="20" fill="#8B7355"/>
+  <polygon points="8,140 30,140 25,125 15,125" fill="#FFD700" opacity="0.9"/>
+  <ellipse cx="19" cy="125" rx="8" ry="3" fill="#FFF9C4" opacity="0.8"/>
+
+  <!-- Bedside table right -->
+  <rect x="267" y="158" width="28" height="36" rx="3" fill="#5C3D1E"/>
+  <rect x="269" y="160" width="24" height="15" rx="2" fill="#7A5230"/>
+  <rect x="269" y="177" width="24" height="15" rx="2" fill="#7A5230"/>
+
+  <!-- Ceiling light -->
+  <ellipse cx="200" cy="5" rx="30" ry="5" fill="#D4A017" opacity="0.6"/>
+  <path d="M185 5 Q200 35 215 5" fill="#FFF9C4" opacity="0.3"/>
+
+  <!-- Room label badge -->
+  <rect x="8" y="8" width="130" height="32" rx="6" fill="url(#badge)" opacity="0.92"/>
+  <text x="18" y="20" font-family="Georgia, serif" font-size="9" fill="#FFD700" font-weight="bold">🛏️ STANDARD ROOM</text>
+  <text x="18" y="33" font-family="Arial, sans-serif" font-size="8" fill="#aaa">Cozy · WiFi · Breakfast</text>
+</svg>

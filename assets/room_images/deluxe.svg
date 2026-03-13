@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" width="400" height="260">
+  <defs>
+    <linearGradient id="dwall" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#e8dcc8"/>
+      <stop offset="100%" style="stop-color:#d8c8a8"/>
+    </linearGradient>
+    <linearGradient id="dfloor" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#c8a86a"/>
+      <stop offset="100%" style="stop-color:#a88848"/>
+    </linearGradient>
+    <linearGradient id="dsky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#FF7043"/>
+      <stop offset="40%" style="stop-color:#FF9800"/>
+      <stop offset="100%" style="stop-color:#FFD54F"/>
+    </linearGradient>
+    <linearGradient id="dbed" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#fdf6e3"/>
+      <stop offset="100%" style="stop-color:#ede0c4"/>
+    </linearGradient>
+    <linearGradient id="dbadge" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a1a2e"/>
+      <stop offset="100%" style="stop-color:#16213e"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Wall -->
+  <rect width="400" height="260" fill="url(#dwall)"/>
+
+  <!-- Floor -->
+  <rect y="195" width="400" height="65" fill="url(#dfloor)"/>
+  <line x1="0" y1="210" x2="400" y2="210" stroke="#8B6914" stroke-width="0.8" opacity="0.5"/>
+  <line x1="0" y1="228" x2="400" y2="228" stroke="#8B6914" stroke-width="0.8" opacity="0.5"/>
+  <line x1="0" y1="246" x2="400" y2="246" stroke="#8B6914" stroke-width="0.8" opacity="0.5"/>
+  <line x1="80" y1="195" x2="80" y2="260" stroke="#8B6914" stroke-width="0.5" opacity="0.3"/>
+  <line x1="160" y1="195" x2="160" y2="260" stroke="#8B6914" stroke-width="0.5" opacity="0.3"/>
+  <line x1="240" y1="195" x2="240" y2="260" stroke="#8B6914" stroke-width="0.5" opacity="0.3"/>
+  <line x1="320" y1="195" x2="320" y2="260" stroke="#8B6914" stroke-width="0.5" opacity="0.3"/>
+
+  <!-- Balcony door (large) -->
+  <rect x="250" y="20" width="135" height="178" rx="3" fill="url(#dsky)"/>
+  <!-- Sunset details -->
+  <circle cx="317" cy="55" r="22" fill="#FFD700" opacity="0.9"/>
+  <ellipse cx="317" cy="160" rx="100" ry="25" fill="#FF5722" opacity="0.3"/>
+  <!-- City silhouette -->
+  <rect x="255" y="145" width="15" height="35" fill="#333" opacity="0.6"/>
+  <rect x="273" y="135" width="18" height="45" fill="#333" opacity="0.6"/>
+  <rect x="295" y="148" width="12" height="30" fill="#333" opacity="0.5"/>
+  <rect x="340" y="140" width="20" height="38" fill="#333" opacity="0.6"/>
+  <rect x="363" y="152" width="14" height="26" fill="#333" opacity="0.5"/>
+  <!-- Door frame -->
+  <rect x="250" y="20" width="135" height="178" rx="3" fill="none" stroke="#8B7355" stroke-width="5"/>
+  <line x1="317" y1="20" x2="317" y2="198" stroke="#8B7355" stroke-width="4"/>
+  <!-- Door handle -->
+  <circle cx="308" cy="112" r="4" fill="#D4A017"/>
+  <circle cx="326" cy="112" r="4" fill="#D4A017"/>
+
+  <!-- Balcony railing glimpse -->
+  <rect x="250" y="190" width="135" height="8" fill="#8B7355" opacity="0.8"/>
+
+  <!-- Curtains -->
+  <path d="M248 18 Q235 100 242 198" fill="#8B4513" opacity="0.7"/>
+  <path d="M385 18 Q398 100 392 198" fill="#8B4513" opacity="0.7"/>
+
+  <!-- Headboard - elegant dark wood -->
+  <rect x="20" y="85" width="210" height="80" rx="10" fill="#2C1810"/>
+  <rect x="28" y="92" width="194" height="66" rx="8" fill="#3D2214"/>
+  <!-- Decorative headboard panels -->
+  <rect x="35" y="98" width="55" height="50" rx="5" fill="#4A2C18" stroke="#2C1810" stroke-width="1"/>
+  <rect x="97" y="98" width="55" height="50" rx="5" fill="#4A2C18" stroke="#2C1810" stroke-width="1"/>
+  <rect x="159" y="98" width="55" height="50" rx="5" fill="#4A2C18" stroke="#2C1810" stroke-width="1"/>
+
+  <!-- Bed base -->
+  <rect x="15" y="160" width="225" height="42" rx="5" fill="#1E0F08"/>
+
+  <!-- Mattress -->
+  <rect x="20" y="153" width="215" height="50" rx="7" fill="url(#dbed)"/>
+
+  <!-- Premium pillows -->
+  <rect x="28" y="157" width="80" height="30" rx="9" fill="white"/>
+  <rect x="31" y="160" width="74" height="24" rx="8" fill="#FAFAFA"/>
+  <!-- Pillow decorative line -->
+  <line x1="68" y1="160" x2="68" y2="184" stroke="#e0d8c8" stroke-width="1"/>
+
+  <rect x="120" y="157" width="80" height="30" rx="9" fill="white"/>
+  <rect x="123" y="160" width="74" height="24" rx="8" fill="#FAFAFA"/>
+  <line x1="160" y1="160" x2="160" y2="184" stroke="#e0d8c8" stroke-width="1"/>
+
+  <!-- Luxury blanket -->
+  <rect x="20" y="176" width="215" height="27" rx="5" fill="#1B4F72" opacity="0.92"/>
+  <rect x="20" y="176" width="215" height="8" rx="3" fill="#2471A3" opacity="0.7"/>
+  <!-- Gold trim -->
+  <rect x="20" y="176" width="215" height="3" rx="1" fill="#FFD700" opacity="0.6"/>
+
+  <!-- Nightstand left -->
+  <rect x="0" y="162" width="18" height="38" rx="3" fill="#2C1810"/>
+  <rect x="1" y="163" width="16" height="17" rx="2" fill="#3D2214"/>
+  <rect x="1" y="182" width="16" height="16" rx="2" fill="#3D2214"/>
+  <!-- Elegant lamp -->
+  <rect x="4" y="145" width="10" height="18" fill="#5D4E37"/>
+  <path d="M0 145 Q9 130 18 145" fill="#FFFDE7" opacity="0.9"/>
+  <ellipse cx="9" cy="130" rx="9" ry="3" fill="#FFF9C4"/>
+
+  <!-- Nightstand right -->
+  <rect x="233" y="162" width="18" height="38" rx="3" fill="#2C1810"/>
+  <rect x="234" y="163" width="16" height="17" rx="2" fill="#3D2214"/>
+  <rect x="234" y="182" width="16" height="16" rx="2" fill="#3D2214"/>
+
+  <!-- Chandelier -->
+  <line x1="200" y1="0" x2="200" y2="18" stroke="#8B7355" stroke-width="3"/>
+  <ellipse cx="200" cy="20" rx="25" ry="8" fill="#D4A017" opacity="0.8"/>
+  <!-- Crystal drops -->
+  <circle cx="182" cy="26" r="3" fill="#FFF9C4" opacity="0.9"/>
+  <circle cx="192" cy="28" r="3" fill="#FFF9C4" opacity="0.9"/>
+  <circle cx="200" cy="28" r="3" fill="#FFF9C4" opacity="0.9"/>
+  <circle cx="210" cy="28" r="3" fill="#FFF9C4" opacity="0.9"/>
+  <circle cx="218" cy="26" r="3" fill="#FFF9C4" opacity="0.9"/>
+
+  <!-- Badge -->
+  <rect x="8" y="8" width="140" height="34" rx="6" fill="url(#dbadge)" opacity="0.93"/>
+  <text x="18" y="21" font-family="Georgia, serif" font-size="9" fill="#FFD700" font-weight="bold">🌟 DELUXE ROOM</text>
+  <text x="18" y="35" font-family="Arial, sans-serif" font-size="8" fill="#aaa">Balcony · Sunset View · Bar</text>
+</svg>
